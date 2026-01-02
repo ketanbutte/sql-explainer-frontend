@@ -2,7 +2,7 @@ export async function explainSQL(payload: {
   sql: string;
   dialect: string;
   persona: string;
-}) {
+}) {console.log("PAYLOAD BEING SENT:", payload);
   const res = await fetch("http://127.0.0.1:8000/explain", {
     method: "POST",
     headers: {
